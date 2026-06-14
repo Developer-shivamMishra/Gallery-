@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+html, body {
+    height: 100%;
+    width: 100%;
+    background-color: #111;
+    color: aliceblue;
+}
+.photos{
+    margin-top: 20px;
+    margin-left: 20px;
+}
+.btn{
+    margin-top: 37px;
+}
+button{
+    background-color: rgba(246, 226, 7, 0.714);
+    color: #000;
+    padding: 7px 20px;
+    font-size: 20px;
+    font-weight: 500;
+    border: 2px solid #000;
+    font-family: sans-serif;
+}
